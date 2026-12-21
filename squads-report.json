@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-21T10:42:12.713Z",
+  "leagues": {
+    "tur.1": {
+      "name": "Süper Lig",
+      "teams": 18,
+      "withSquad": 18,
+      "players": 620
+    },
+    "eng.1": {
+      "name": "Premier Lig",
+      "teams": 20,
+      "withSquad": 20,
+      "players": 618
+    },
+    "esp.1": {
+      "name": "La Liga",
+      "teams": 20,
+      "withSquad": 20,
+      "players": 666
+    },
+    "ita.1": {
+      "name": "Serie A",
+      "teams": 20,
+      "withSquad": 20,
+      "players": 668
+    },
+    "ger.1": {
+      "name": "Bundesliga",
+      "teams": 18,
+      "withSquad": 18,
+      "players": 549
+    },
+    "fra.1": {
+      "name": "Ligue 1",
+      "teams": 18,
+      "withSquad": 18,
+      "players": 560
+    }
+  },
+  "lastXI": 114,
+  "faces": 135,
+  "logos": 114
+}
